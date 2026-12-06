@@ -1,0 +1,3 @@
+# 02_areas
+
+Dlouhodobé oblasti bez konce: tým, zdraví, učení, finance…
