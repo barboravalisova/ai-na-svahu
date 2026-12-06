@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/readme-banner-dark.png">
-  <img alt="Druhý mozek, který se plní sám. Startovací sada podle metody PARA." src="docs/readme-banner.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/barboravalisova/ai-na-svahu/raw/gh-pages/docs/readme-banner-dark.png">
+  <img alt="Druhý mozek, který se plní sám. Startovací sada podle metody PARA." src="https://github.com/barboravalisova/ai-na-svahu/raw/gh-pages/docs/readme-banner.png">
 </picture>
 
 <p align="center">
