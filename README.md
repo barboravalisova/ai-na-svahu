@@ -61,9 +61,11 @@ Programovat ani nic instalovat nemusíte. Na firemním počítači použijte ná
 04_archive/        hotové a neaktivní projekty
 99_system/         vaše pravidla, jmenná konvence a šablony
 prompt/            lehká verze pro chat: tři prompty
-.claude/skills/    tři skilly: nastavení, AI kontext, uzavři práci
-AGENTS.md          pravidla pro AI
+.agents/skills/    tři skilly: nastavení, AI kontext, uzavři práci
+.claude/skills/    odkazy na skilly pro Claude Code
+AGENTS.md          pravidla pro AI, čte je každý nástroj
 CLAUDE.md          odkaz na AGENTS.md pro Claude Code
+GEMINI.md          odkaz na AGENTS.md pro Gemini
 ```
 
 ## Co se plní samo
@@ -83,7 +85,7 @@ CLAUDE.md          odkaz na AGENTS.md pro Claude Code
 | „Uzavři práci“ | zapíše do taháku stav, rozhodnutí a další krok |
 | „Roztřiď inbox“ | navrhne, kam co patří a jak se to má jmenovat |
 
-Za tím jsou tři skilly ve složce `.claude/skills/`. Jsou to obyčejné textové soubory. Claude Code je načte sám, ostatní nástroje je najdou přes `AGENTS.md`.
+Za tím jsou tři skilly ve složce `.agents/skills/` podle otevřeného standardu [Agent Skills](https://agentskills.io). Jsou to obyčejné textové soubory a nejsou vázané na jeden nástroj: Codex a další nástroje se standardem je načtou samy, Claude Code přes odkazy v `.claude/skills/` a všechny ostatní přes rozcestník v `AGENTS.md`.
 
 ### A další věty pro každý den
 
@@ -98,7 +100,7 @@ Za tím jsou tři skilly ve složce `.claude/skills/`. Jsou to obyčejné textov
 
 ## Napojení na Obsidian
 
-Chcete poznámky i graf propojení jako já? Nainstalujte si [Obsidian](https://obsidian.md), zvolte **Open folder as vault** a vyberte tuhle složku. Nic se nemění, AI dál pracuje se stejnými soubory. Složku `.claude` Obsidian nezobrazuje, to je v pořádku.
+Chcete poznámky i graf propojení jako já? Nainstalujte si [Obsidian](https://obsidian.md), zvolte **Open folder as vault** a vyberte tuhle složku. Nic se nemění, AI dál pracuje se stejnými soubory. Složky `.agents` a `.claude` Obsidian nezobrazuje, to je v pořádku.
 
 ## Časté otázky
 
@@ -146,7 +148,7 @@ Napište „Proveď mě nastavením“: AI shrne, co o vás ví, a zeptá se, co
 <summary><b>Nová verze sady</b></summary>
 <br>
 
-Až sadu vylepším, stáhněte si novou verzi a nahraďte jen `AGENTS.md`, `CLAUDE.md` a složky `.claude` a `prompt`. Vaše projekty a `99_system/moje-pravidla.md` zůstanou, jak jsou.
+Až sadu vylepším, stáhněte si novou verzi a nahraďte jen `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` a složky `.agents`, `.claude` a `prompt`. Vaše projekty a `99_system/moje-pravidla.md` zůstanou, jak jsou.
 
 </details>
 

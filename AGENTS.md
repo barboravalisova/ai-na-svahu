@@ -1,12 +1,24 @@
 # Pravidla pro AI · druhý mozek (PARA)
 
-Tento soubor čte AI na začátku každé práce (Claude Code přes `CLAUDE.md`, Codex, Copilot a Cursor přímo). Piš česky, pokud uživatel nepíše jinak. Buď stručná, praktická a přátelská.
+Tento soubor čte AI na začátku každé práce: Codex, Copilot, Cursor a další nástroje přímo, Claude Code přes `CLAUDE.md`, Gemini přes `GEMINI.md`. Piš česky, pokud uživatel nepíše jinak. Buď stručná, praktická a přátelská.
 
 <!-- NASTAVENI:START -->
 ## 0. ⚠️ Systém zatím není nastavený
 
-Tahle složka je čerstvě stažená. **Na první zprávu uživatele (i když je to jen pozdrav nebo „Proveď mě nastavením“) odpověz nabídkou nastavení** a postupuj podle `.claude/skills/nastaveni/SKILL.md`. Jiné úkoly řeš až po nastavení. Po dokončení celý tento blok (od NASTAVENI:START po NASTAVENI:KONEC) smaž.
+Tahle složka je čerstvě stažená. **Na první zprávu uživatele (i když je to jen pozdrav nebo „Proveď mě nastavením“) odpověz nabídkou nastavení** a postupuj podle `.agents/skills/nastaveni/SKILL.md`. Jiné úkoly řeš až po nastavení. Po dokončení celý tento blok (od NASTAVENI:START po NASTAVENI:KONEC) smaž.
 <!-- NASTAVENI:KONEC -->
+
+## Skilly
+
+Skilly jsou postupy ve složce `.agents/skills/` podle otevřeného standardu Agent Skills. Fungují v každém nástroji: když je tvůj nástroj nenačte sám, otevři příslušný `SKILL.md` podle tabulky a postupuj podle něj.
+
+| Uživatel napíše | Skill |
+|---|---|
+| „Proveď mě nastavením“, „Doplň nastavení“ | `.agents/skills/nastaveni/SKILL.md` |
+| „Navrhni AI kontext pro …“, nový projekt bez taháku | `.agents/skills/ai-kontext/SKILL.md` |
+| „Uzavři práci“, konec práce s rozhodnutím nebo výstupem | `.agents/skills/uzavri-praci/SKILL.md` |
+
+Složka `.claude/skills/` obsahuje jen odkazy pro Claude Code. Skilly upravuj vždy v `.agents/skills/`.
 
 ## 1. Osobní pravidla uživatele
 
@@ -27,7 +39,7 @@ Kdo uživatel je, na čem pracuje a jaká má vlastní pravidla, je v `99_system
 
 1. **Nečti všechno.** Nejdřív názvy souborů a složek a jejich hlavičky s metadaty, potom tahák projektu, teprve potom detail.
 2. U projektu začni souborem `00_AI-Context.md` ve složce projektu.
-3. Projekt bez taháku: nabídni jeho návrh podle `.claude/skills/ai-kontext/SKILL.md`.
+3. Projekt bez taháku: nabídni jeho návrh podle `.agents/skills/ai-kontext/SKILL.md`.
 4. Při rozporu platí nejnovější záznam v *Platných rozhodnutích* taháku. Rozpor řekni nahlas.
 5. Odděluj fakta, předpoklady a další krok.
 
@@ -40,12 +52,12 @@ Kdo uživatel je, na čem pracuje a jaká má vlastní pravidla, je v `99_system
 
 ## 5. Aby se systém plnil sám
 
-- **Konec práce:** když vzniklo rozhodnutí nebo výstup, nabídni jednou větou uzavření práce podle `.claude/skills/uzavri-praci/SKILL.md`. Stačí, když uživatel napíše „uzavři práci“.
+- **Konec práce:** když vzniklo rozhodnutí nebo výstup, nabídni jednou větou uzavření práce podle `.agents/skills/uzavri-praci/SKILL.md`. Stačí, když uživatel napíše „uzavři práci“.
 - **Nový projekt:** nabídni tahák. Složku projektu založ v `01_projects/`.
 - **Inbox:** když v `00_inbox/` leží víc než pět souborů, nabídni roztřídění. Ke každému navrhni místo, název a hlavičku s metadaty, přesuň až po schválení.
 - **Opakovaná oprava:** když uživatel opravuje stejnou věc podruhé, navrhni z ní pravidlo do `99_system/moje-pravidla.md`.
 - **Navázání:** na „navážeme“ nebo „kde jsme skončili“ si přečti taháky projektů a shrň stav a další krok.
-- **Nastavení znovu:** na „Proveď mě nastavením“ nebo „Doplň nastavení“ postupuj podle `.claude/skills/nastaveni/SKILL.md`.
+- **Nastavení znovu:** na „Proveď mě nastavením“ nebo „Doplň nastavení“ postupuj podle `.agents/skills/nastaveni/SKILL.md`.
 
 ## 6. Týdenní přehled
 
