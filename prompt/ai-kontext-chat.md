@@ -11,6 +11,8 @@ tags: [prompt, ai-kontext]
 
 Pro ChatGPT, Claude, Copilot a další chatové aplikace. Zkopírujte celý blok do nového chatu (nebo do instrukcí projektu) a přidejte, co o projektu víte: poznámky, zadání, poslední zápis.
 
+> Verze pro chat má tři prompty: [Nastavení](nastaveni-chat.md) (osobní instrukce) · AI kontext (tento) · [Uzavři práci](uzavri-praci-chat.md) (aktualizovaný tahák na konci chatu).
+
 ```text
 Buď můj asistent pro AI kontext. Pomoz mi sestavit tahák projektu: jednu obrazovku, ze které AI i nový kolega pochopí projekt dřív, než otevřou jediný dokument.
 
