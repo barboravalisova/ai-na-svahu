@@ -14,6 +14,7 @@
 <p align="center">
   <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square">
   <img alt="Codex" src="https://img.shields.io/badge/Codex-141413?style=flat-square">
+  <img alt="Gemini CLI" src="https://img.shields.io/badge/Gemini_CLI-6B6A63?style=flat-square">
   <img alt="Obsidian" src="https://img.shields.io/badge/Obsidian-7F6DF2?style=flat-square">
   <img alt="Licence CC BY 4.0" src="https://img.shields.io/badge/licence-CC_BY_4.0-6B6A63?style=flat-square">
 </p>
@@ -47,7 +48,11 @@ Další den stačí začít větou **„Navážeme, kde jsme skončili.“**
 |---|---|---|
 | **Claude Code** | placené předplatné Claude | aplikace Claude (desktop) nebo terminál, nejvíc vyzkoušené |
 | **Codex** | předplatné ChatGPT s přístupem ke Codexu | aplikace Codex nebo terminál |
+| Gemini CLI | účet Google | terminál, funguje přes `GEMINI.md` |
 | GitHub Copilot, Cursor | jejich předplatné | fungují přes `AGENTS.md` |
+| Jen chat (ChatGPT, Claude, Copilot) | stačí i bezplatná verze | [tři prompty pro chat](prompt/) |
+
+Sada je **agnostická**: není vázaná na jeden AI nástroj. Pravidla jsou v `AGENTS.md`, skilly podle otevřeného standardu Agent Skills, všechno v obyčejných textových souborech. Když nástroj změníte, složka zůstane stejná.
 
 Programovat ani nic instalovat nemusíte. Na firemním počítači použijte nástroj, který máte v práci schválený.
 
