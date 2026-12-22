@@ -7,7 +7,8 @@
   <a href="https://barboravalisova.github.io/ai-na-svahu"><b>Web sady</b></a> &nbsp;·&nbsp;
   <a href="#jak-začít">Jak začít</a> &nbsp;·&nbsp;
   <a href="#tři-věty-které-stačí-znát">Tři věty</a> &nbsp;·&nbsp;
-  <a href="prompt/ai-kontext-chat.md">Verze pro chat</a>
+  <a href="prompt/">Verze pro chat</a> &nbsp;·&nbsp;
+  <a href="#časté-otázky">Časté otázky</a>
 </p>
 
 <p align="center">
@@ -30,7 +31,7 @@ Je to můj systém práce s AI ve zjednodušené verzi. Nic nevyplňujete ručn�
 1. **Stáhněte si sadu.** Zelené tlačítko **Code → Download ZIP**, nebo **Use this template**, pokud chcete vlastní kopii na GitHubu.
 2. **Rozbalte složku** a uložte si ji, kam chcete: na disk nebo do svého cloudu (OneDrive, iCloud, Google Disk). V cloudu ji nastavte jako dostupnou offline.
 3. **Otevřete celou složku** v Claude Code nebo Codexu.
-4. **Napište „Proveď mě nastavením“.** AI se bude ptát po jedné otázce. Nic nezapíše, dokud to neschválíte.
+4. **Napište „Proveď mě nastavením“.** Vyberete si rychlé nastavení (asi 5 minut) nebo důkladné (asi 15 minut). AI se bude ptát po jedné otázce a nic nezapíše, dokud to neschválíte.
 
 Další den stačí začít větou **„Navážeme, kde jsme skončili.“**
 
@@ -38,7 +39,7 @@ Další den stačí začít větou **„Navážeme, kde jsme skončili.“**
 > Vlastní kopii na GitHubu nastavte jako **Private**. Budou v ní vaše projekty.
 
 > [!TIP]
-> **Máte jen chat** (ChatGPT, Claude, Copilot)? Použijte [lehkou verzi pro chat](prompt/ai-kontext-chat.md): tahák projektu za pět minut.
+> **Máte jen chat** (ChatGPT, Claude, Copilot)? Použijte [lehkou verzi pro chat](prompt/): tři prompty pro nastavení, tahák projektu a uzavření práce.
 
 ## Co budete potřebovat
 
@@ -59,7 +60,7 @@ Programovat ani nic instalovat nemusíte. Na firemním počítači použijte ná
 03_resources/      znovupoužitelné šablony, prompty a návody
 04_archive/        hotové a neaktivní projekty
 99_system/         vaše pravidla, jmenná konvence a šablony
-prompt/            lehká verze pro chat
+prompt/            lehká verze pro chat: tři prompty
 .claude/skills/    tři skilly: nastavení, AI kontext, uzavři práci
 AGENTS.md          pravidla pro AI
 CLAUDE.md          odkaz na AGENTS.md pro Claude Code
@@ -84,15 +85,68 @@ CLAUDE.md          odkaz na AGENTS.md pro Claude Code
 
 Za tím jsou tři skilly ve složce `.claude/skills/`. Jsou to obyčejné textové soubory. Claude Code je načte sám, ostatní nástroje je najdou přes `AGENTS.md`.
 
+### A další věty pro každý den
+
+| Napíšete | AI udělá |
+|---|---|
+| „Navážeme, kde jsme skončili“ | přečte taháky a shrne stav a další krok |
+| „Týdenní přehled“ | ukáže, co je na řadě, co stojí déle než dva týdny a co leží v inboxu |
+| „Kam to mám uložit?“ | navrhne místo, název a hlavičku s metadaty |
+| „Udělej z toho pravidlo“ | zapíše opakovanou opravu do vašich pravidel |
+| „Projekt … je hotový“ | navrhne stav Done a přesun do archivu |
+| „Doplň nastavení“ | doptá se na to, co při nastavení chybělo |
+
 ## Napojení na Obsidian
 
 Chcete poznámky i graf propojení jako já? Nainstalujte si [Obsidian](https://obsidian.md), zvolte **Open folder as vault** a vyberte tuhle složku. Nic se nemění, AI dál pracuje se stejnými soubory. Složku `.claude` Obsidian nezobrazuje, to je v pořádku.
+
+## Časté otázky
+
+<details>
+<summary><b>AI se neptá na nastavení</b></summary>
+<br>
+
+Napište „Proveď mě nastavením“. Zkontrolujte, že máte v nástroji otevřenou celou složku, ne jen jeden soubor.
+
+</details>
+
+<details>
+<summary><b>Co citlivá data?</b></summary>
+<br>
+
+Hesla, přístupové údaje, osobní a klientská data do souborů nepatří. AI je tam podle pravidel nezapíše, ani když je zmíníte. S firemními daty pracujte jen v nástroji, který máte v práci schválený.
+
+</details>
+
+<details>
+<summary><b>Musím používat Obsidian nebo GitHub?</b></summary>
+<br>
+
+Ne. Jsou to obyčejné textové soubory v jedné složce. Obsidian přidá hezčí čtení a graf propojení, GitHub zálohu a historii změn. Obojí je volitelné.
+
+</details>
+
+<details>
+<summary><b>Funguje to i v angličtině?</b></summary>
+<br>
+
+Ano. AI odpovídá jazykem, kterým píšete. Pravidla v `AGENTS.md` jsou česky, ale AI jim rozumí v jakémkoli jazyce.
+
+</details>
+
+<details>
+<summary><b>Jak začít znovu?</b></summary>
+<br>
+
+Napište „Proveď mě nastavením“: AI shrne, co o vás ví, a zeptá se, co změnit. Úplně od nuly začnete s čistě staženou sadou.
+
+</details>
 
 <details>
 <summary><b>Nová verze sady</b></summary>
 <br>
 
-Až sadu vylepším, stáhněte si novou verzi a nahraďte jen `AGENTS.md`, `CLAUDE.md` a složku `.claude`. Vaše projekty a `99_system/moje-pravidla.md` zůstanou, jak jsou.
+Až sadu vylepším, stáhněte si novou verzi a nahraďte jen `AGENTS.md`, `CLAUDE.md` a složky `.claude` a `prompt`. Vaše projekty a `99_system/moje-pravidla.md` zůstanou, jak jsou.
 
 </details>
 
